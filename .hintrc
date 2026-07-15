@@ -1,0 +1,41 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "compat-api/css": [
+      "default",
+      {
+        "ignore": [
+          "width: max-content",
+          "width: min-content",
+          "grid-template-columns",
+          "grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr))",
+          "hyphens",
+          "display: grid",
+          "filter",
+          "object-fit",
+          "object-position",
+          "height: max-content",
+          "display: flow-root",
+          "backdrop-filter",
+          "color-scheme"
+        ]
+      }
+    ],
+    "axe/text-alternatives": [
+      "default",
+      {
+        "image-alt": "off"
+      }
+    ],
+    "axe/name-role-value": [
+      "default",
+      {
+        "link-name": "off"
+      }
+    ],
+    "disown-opener": "off",
+    "css-prefix-order": "off"
+  }
+}

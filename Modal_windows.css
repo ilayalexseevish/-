@@ -1,0 +1,184 @@
+body {
+    overflow: initial;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+.popup {
+    overflow: auto;
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 106px;
+    background: rgb(255, 255, 255);
+    width: 1011px;
+    height: 400px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+.popup-content {
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    left: 910px;
+    top: 20px;
+}
+
+.TextBlock {
+    margin-top: 25px;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+h2 {
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.Block {
+    margin-top: 30px;
+}
+
+.TextBox1,
+.TextBox2 {
+
+    width: 691px;
+    height: 49px;
+    border-radius: 19px;
+    background: rgb(231, 231, 231);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    outline: none;
+    border: 0;
+    font-size: 24px;
+    padding-left: 24px;
+}
+
+.TextBox1 {
+    margin-bottom: 20px;
+}
+
+.DateBlock {
+    margin-top: 30px;
+}
+
+.DateBox {
+    margin: 10px auto 0px;
+    width: 196px;
+    height: 43px;
+    border-radius: 16px;
+    background: rgb(231, 231, 231);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+input[type="date"] {
+    background: transparent;
+    color: rgb(0, 0, 0);
+    border: none;
+    width: 174px;
+    height: 43px;
+    color-scheme: dark;
+    font-size: 21px;
+    outline: none;
+}
+
+.TimeBlock {
+    margin-top: 30px;
+}
+
+.TimeBox {
+    display: flex;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 20px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+input[class="TimeBut"] {
+    outline: none;
+    width: 155px;
+    height: 47px;
+    border-radius: 29px;
+    background: rgb(231, 231, 231);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    font-size: 24px;
+    border: none;
+}
+
+button[class="TimeBut"] {
+    outline: none;
+    width: 155px;
+    height: 47px;
+    border-radius: 29px;
+    background: rgb(231, 231, 231);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    font-size: 24px;
+    border: none;
+}
+
+.Cordination {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+.CordinationBox {
+    display: flex;
+}
+
+.GreenSquare {
+    width: 35px;
+    height: 35px;
+    border-radius: 11px;
+    background: rgb(0, 226, 9);
+}
+
+.RedSquare {
+    width: 35px;
+    height: 35px;
+    border-radius: 11px;
+    background: rgb(202, 0, 0);
+}
+
+h3 {
+    font-size: 24px;
+    margin-left: 10px;
+    margin-bottom: 0;
+}
+
+input[class="SignUpBut"] {
+    outline: none;
+    border: none;
+    width: 280px;
+    height: 64px;
+    border-radius: 48.5px;
+    background: rgb(0, 226, 9);
+    font-size: 36px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    margin-top: 30px;
+}
+
+.btn-danger {
+    background-color: red;
+}
+
+.btn-success {
+    background-color: green;
+}
